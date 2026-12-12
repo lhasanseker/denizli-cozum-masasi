@@ -4,27 +4,47 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Denizli Çözüm Masası | Prototip tanıtımı</title>
-  <meta name="description" content="Hasan Şeker’in Pamukkale Üniversitesi öğrencisi olarak geliştirdiği belediye bildirim prototipini izleyin.">
-  <meta property="og:image" content="https://lhasanseker.github.io/denizli-cozum-masasi/kapak.jpg?v=4828d2a6">
+  <meta name="description" content="Hasan Şeker’in Pamukkale Üniversitesi öğrencisi olarak geliştirdiği belediye bildirim prototipinin 60 FPS Full HD animasyonlu tanıtımını izleyin.">
+  <meta property="og:title" content="Denizli Çözüm Masası | Prototip tanıtımı">
+  <meta property="og:description" content="Fotoğraf, harita ve PostGIS akıllı yönlendirmeyle uçtan uca belediye bildirim ve takip platformu.">
+  <meta property="og:image" content="https://lhasanseker.github.io/denizli-cozum-masasi/kapak.jpg?v=7253ae8d">
   <style>
-    body { margin:0; background:#f6f7f1; color:#16251f; font:1rem/1.55 'Segoe UI',system-ui,sans-serif }
-    main { width:min(1000px,92%); margin:clamp(24px,5vh,60px) auto }
-    h1 { font-size:clamp(2.15rem,5vw,4rem); line-height:1.04; letter-spacing:-.05em; color:#154e40; margin:0 }
-    p { max-width:69ch; margin:1rem 0; color:#455d54 }
-    video { display:block; width:100%; aspect-ratio:16/9; background:#103d33; border-radius:12px; box-shadow:0 8px 28px #14362717 }
+    :root { color-scheme: light }
+    body { margin:0; background:#f6f7f1; color:#16251f; font:1rem/1.58 'Segoe UI',system-ui,-apple-system,sans-serif }
+    main { width:min(1040px,92%); margin:clamp(24px,5vh,56px) auto }
+    .kicker { display:inline-flex; align-items:center; gap:.5rem; padding:.32rem .8rem; border-radius:999px; background:#e4efe7; color:#154e40; font-size:.78rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; margin-bottom:.85rem }
+    .kicker::before { content:""; width:7px; height:7px; border-radius:50%; background:#26785f }
+    h1 { font-size:clamp(2.15rem,5vw,3.9rem); line-height:1.04; letter-spacing:-.045em; color:#133d32; margin:0 }
+    p { max-width:68ch; margin:1rem 0; color:#455d54 }
+    .player-wrap { margin:1.4rem 0 1rem; border-radius:16px; overflow:hidden; background:#071c17; box-shadow:0 22px 54px -16px rgba(13,44,34,.28), 0 6px 18px -6px rgba(13,44,34,.14); border:1px solid #d4dfd7 }
+    video { display:block; width:100%; aspect-ratio:16/9; background:#071c17 }
+    .meta { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.75rem; font-size:.93rem; color:#4b6359 }
+    .tags { display:flex; flex-wrap:wrap; gap:.45rem }
+    .tags span { padding:.24rem .68rem; border-radius:999px; background:#eaf0e8; color:#184a3d; font-size:.8rem; font-weight:600 }
     a { color:#154e40; text-underline-offset:.22em; font-weight:600 }
-    footer { display:flex; flex-wrap:wrap; justify-content:space-between; margin-top:1.4rem; gap:.8rem; border-top:1px solid #c5d4cc; padding-top:1rem }
+    footer { display:flex; flex-wrap:wrap; justify-content:space-between; margin-top:1.5rem; gap:.8rem; border-top:1px solid #cddad1; padding-top:1rem; font-size:.95rem }
   </style>
 </head>
 <body>
   <main>
+    <div class="kicker">60 FPS · Full HD · Animasyonlu Tanıtım</div>
     <h1>Denizli Çözüm Masası</h1>
-    <p>Kaldırım hasarı bildirimi hangi birime ulaşır? Vatandaş sonucu nasıl öğrenir? Prototipin bildirim, yönlendirme ve takip ekranlarını izleyin.</p>
-    <video controls playsinline preload="metadata" poster="kapak.jpg?v=4828d2a6" aria-label="Denizli Çözüm Masası prototipinin 40 saniyelik animasyonlu tanıtımı" src="tanitim.mp4?v=f5ae4afa"></video>
-    <p>40 saniye · Full HD · Müzikli tanıtım. Uygulama ekranlarında örnek veriler kullanıldı.</p>
+    <p>Kaldırım hasarı bildirimi doğru birime nasıl ulaşır? Belediye ekipleri iş yükünü nasıl yönetir? Vatandaş sonucu giriş yapmadan nasıl takip eder? Prototipin web ve mobil ekranlarını izleyin.</p>
+    <div class="player-wrap">
+      <video controls playsinline preload="metadata" poster="kapak.jpg?v=7253ae8d" aria-label="Denizli Çözüm Masası prototipinin 43 saniyelik 60 FPS Full HD animasyonlu tanıtımı" src="tanitim.mp4?v=e4b22496"></video>
+    </div>
+    <div class="meta">
+      <span>43 saniye · 60 FPS Full HD · Müzikli ve ses efektli tanıtım. Ekranlarda örnek veriler kullanıldı.</span>
+      <div class="tags">
+        <span>Vue 3</span>
+        <span>Laravel 12</span>
+        <span>PostGIS</span>
+        <span>Docker</span>
+      </div>
+    </div>
     <footer>
       <span>Hasan Şeker · Pamukkale Üniversitesi</span>
-      <a href="tanitim.mp4?v=f5ae4afa" download>Videoyu indir</a>
+      <a href="tanitim.mp4?v=e4b22496" download="Denizli-Cozum-Masasi-Tanitim.mp4">Videoyu indir</a>
       <a href="https://github.com/lhasanseker/denizli-cozum-masasi">Proje ve ekran görüntüleri</a>
     </footer>
   </main>
