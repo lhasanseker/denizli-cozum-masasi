@@ -4,9 +4,9 @@
 
 Pamukkale Üniversitesi öğrencisi Hasan Şeker tarafından geliştirildi. Proje, vatandaşın bildirimini doğru birime ulaştırmayı ve belediye personeli ile saha ekibinin çözüm sürecini aynı kayıt üzerinden takip etmesini amaçlıyor.
 
-**[Prototipin tanıtım videosunu izle · 40 saniye](https://lhasanseker.github.io/denizli-cozum-masasi/)**
+**[Animasyonlu tanıtımı izle · 40 saniye · Full HD](https://lhasanseker.github.io/denizli-cozum-masasi/)**
 
-Çalışan prototipte bir kaldırım hasarının ilgili birime nasıl yönlendirildiğini, belediye panelini ve örnek bir başvurunun nasıl sorgulandığını izleyin.
+Kaldırım hasarı örneği üzerinden bir bildirimin Merkezefendi Belediyesi Fen İşleri’ne nasıl ulaştığını ve vatandaşın sonucu nasıl takip ettiğini izleyin.
 
 ![Denizli Çözüm Masası ana sayfası ve örnek bildirim akışı](docs/screenshots/ana-sayfa.jpg)
 
